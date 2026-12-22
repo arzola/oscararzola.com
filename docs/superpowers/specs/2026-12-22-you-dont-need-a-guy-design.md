@@ -1,6 +1,6 @@
 # "You don't need a guy": site refresh
 
-Status: awaiting Os's approval
+Status: approved by Os, 2026-12-22
 
 ## Intent
 
@@ -144,9 +144,15 @@ prove the Kotlin Multiplatform work.
 
 Layout: Immigria full width, the other three in a row below (stacked on phones).
 
-**Also in evidence: Vibe Trivia** (vibe-trivia.com). Live trivia on any topic,
-played on phones. Any MCP-capable AI can write the questions. "The defendant
-built this voluntarily."
+**Also in evidence** (two smaller cards):
+
+- **Vibe Trivia** (vibe-trivia.com). Live trivia on any topic, played on phones.
+  Any MCP-capable AI can write the questions. "The defendant built this
+  voluntarily."
+- **Meta Ads connector for Looker Studio**, built for Straltera. Open source;
+  links to github.com/arzola/meta-ads-looker-studio-connector. Pulls ad spend
+  and purchase value from Meta into Looker Studio reports. "We followed the
+  money."
 
 ### 6. Other practice areas
 
@@ -206,4 +212,6 @@ Pushing to `main` may publish the site, so nothing is pushed without Os's say-so
   never about its clients or their immigration results.
 - Desafío de Hábitos is named and linked, credited to Ingenia Nutrición.
 - King & Lords is named and linked. The footnote is a joke for Os to confirm.
+- Straltera is named without a link, because its homepage still shows WordPress
+  placeholder content.
 - No speed or sales figures, because none have been provided.
