@@ -8,8 +8,8 @@ export default function Contact() {
           Call Os now!
         </h2>
         <p className="mt-4 text-xl">
-          Tell me your site&apos;s address and what drives you crazy about it. I&apos;ll reply
-          with options and a rough plan.
+          Tell me what you need built, connected, moved or rescued, and what drives you
+          crazy about it today. I&apos;ll reply with options and a rough plan.
         </p>
         <a
           href={EMAIL_LINK}

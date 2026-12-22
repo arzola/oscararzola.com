@@ -2,6 +2,18 @@
 
 Status: approved by Os, 2026-12-22
 
+## Update after first review (overrides the sections below where they differ)
+
+Os also builds apps, SaaS, CRMs, workflows and integrations, so migrations are
+now one of four services instead of the headline.
+
+- Banner "Website guy. App guy. CRM guy. Spreadsheet guy.", then the headline
+  "You don't need four guys." and "You need one guy. Hi, I'm Os."
+- New "Cases I take" section after the hero, each service tied to real work.
+- Case files move up, before the demo. The demo, who does what and the
+  relocation program now explain the website service.
+- "Now taking first clients" applies only to AI-managed websites.
+
 ## Intent
 
 Sell professional migrations from WordPress to Statamic or static sites. After

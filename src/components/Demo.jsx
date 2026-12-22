@@ -30,9 +30,12 @@ export default function Demo() {
     <section id="demo" className="bg-zinc-100 border-t-4 border-black py-12">
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="font-display text-3xl sm:text-4xl uppercase tracking-wide">
-          Tell it what to change
+          Your website, minus the guy
         </h2>
-        <p className="mt-2 text-zinc-700">Dramatization. No real websites were harmed.</p>
+        <p className="mt-2 max-w-2xl text-lg">
+          Once I move your site, you tell your AI what to change. Try it.
+        </p>
+        <p className="mt-1 text-zinc-700">Dramatization. No real websites were harmed.</p>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-2 lg:items-start">
           <div className="border-2 border-black bg-white p-5 shadow-[6px_6px_0_0_rgba(0,0,0,0.85)]">

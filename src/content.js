@@ -1,5 +1,32 @@
 export const EMAIL_LINK =
-  'mailto:vibe@oscararzola.com?subject=' + encodeURIComponent('Get my site out')
+  'mailto:vibe@oscararzola.com?subject=' + encodeURIComponent('I have a case for you')
+
+export const SERVICES = [
+  {
+    title: 'Apps & SaaS',
+    replaces: 'Replaces: the app guy, and the other app guy for Android.',
+    text: 'Mobile apps, web platforms and the backends behind them, from first version to rescue mission.',
+    proof: 'MotaMeet, Desafío de Hábitos, Vibe Trivia',
+  },
+  {
+    title: 'Workflows & integrations',
+    replaces: 'Replaces: the person who copies things between tabs.',
+    text: 'Your forms, payments, ads, reports and AI agents, finally on speaking terms.',
+    proof: 'Immigria, Meta Ads connector',
+  },
+  {
+    title: 'CRMs & internal tools',
+    replaces: 'Replaces: the spreadsheet only one guy understands.',
+    text: 'Intake, admin panels and back offices shaped around how you actually work.',
+    proof: 'Immigria, the Desafío de Hábitos admin app',
+  },
+  {
+    title: 'Website migrations',
+    replaces: 'Replaces: the website guy, who is on vacation.',
+    text: 'Off WordPress or Joomla, onto Statamic or fully static. Then your AI handles the small changes.',
+    proof: 'Immigria',
+  },
+]
 
 export const CASES = [
   {

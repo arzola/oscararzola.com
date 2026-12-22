@@ -1,4 +1,5 @@
 import Hero from './components/Hero'
+import Services from './components/Services'
 import Demo from './components/Demo'
 import WhoDoesWhat from './components/WhoDoesWhat'
 import Relocation from './components/Relocation'
@@ -8,7 +9,7 @@ import Testimonials from './components/Testimonials'
 import Contact from './components/Contact'
 
 const MARQUEE =
-  "You don't need a guy! · Get your site out! · Se habla WordPress! · Rollbacks included! · ".repeat(3)
+  "You don't need four guys! · Apps! · CRMs! · Integrations! · Websites! · Rollbacks included! · ".repeat(3)
 
 function App() {
   return (
@@ -28,16 +29,17 @@ function App() {
 
       <header className="bg-os-red text-white text-center py-4 px-4">
         <p className="text-sm sm:text-base tracking-[0.2em] font-semibold uppercase">
-          Need to change one phone number on your website?
+          Website guy. App guy. CRM guy. Spreadsheet guy.
         </p>
       </header>
 
       <main className="flex-1">
         <Hero />
+        <Services />
+        <CaseFiles />
         <Demo />
         <WhoDoesWhat />
         <Relocation />
-        <CaseFiles />
         <PracticeAreas />
         <Testimonials />
         <Contact />

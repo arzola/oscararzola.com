@@ -35,7 +35,7 @@ export default function WhoDoesWhat() {
           Fine print: rollback covers content, not form submissions or orders.
         </p>
         <p className="mt-6 inline-block bg-black px-4 py-2 font-semibold text-os-yellow">
-          Now taking first clients
+          AI-managed websites: now taking first clients
         </p>
       </div>
     </section>

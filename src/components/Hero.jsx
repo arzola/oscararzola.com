@@ -42,20 +42,20 @@ export default function Hero() {
 
           <h1
             className={`font-display text-5xl sm:text-6xl md:text-7xl leading-tight uppercase tracking-[0.06em] vhs-title ${glitching ? 'glitching' : ''}`}
-            data-text={"You don't need\na guy."}
+            data-text={"You don't need\nfour guys."}
           >
-            You don&apos;t need <span className="block text-os-red">a guy.</span>
+            You don&apos;t need <span className="block text-os-red">four guys.</span>
           </h1>
 
           <p className="font-script text-2xl sm:text-3xl">
-            You need one guy, once. Hi, I&apos;m Os.
+            You need one guy. Hi, I&apos;m Os.
           </p>
 
           <p className="text-lg max-w-xl">
-            I move WordPress sites to Statamic or fully static. After that, you tell your
-            AI what to change.{' '}
+            I build apps, SaaS products, CRMs and the integrations that hold a business
+            together. I also move websites to a place where your AI can run them.{' '}
             <strong className="font-semibold">
-              The site is a joke. The migrations are not.
+              The site is a joke. The work is not.
             </strong>
           </p>
 
@@ -66,13 +66,13 @@ export default function Hero() {
               href="#contact"
               className="pulse-btn inline-flex items-center justify-center rounded-md border-2 border-black bg-os-red px-7 py-3.5 text-base sm:text-lg font-semibold uppercase tracking-[0.2em] text-white shadow-[6px_6px_0_0_rgba(0,0,0,0.85)]"
             >
-              Get my site out
+              Take my case
             </a>
             <a
-              href="#demo"
+              href="#services"
               className="text-base font-semibold underline decoration-dotted underline-offset-4"
             >
-              See how it works
+              See what I take on
             </a>
           </div>
         </div>
