@@ -1,0 +1,133 @@
+export const EMAIL_LINK =
+  'mailto:vibe@oscararzola.com?subject=' + encodeURIComponent('Get my site out')
+
+export const CASES = [
+  {
+    code: '301',
+    status: 'Moved Permanently',
+    title: 'From Joomla to heaven',
+    client: 'Immigria',
+    about: 'Immigration consultancy, Montréal',
+    crime:
+      'Joomla, with a crowd of third-party integrations, intake forms and a CRM that all needed to talk to each other.',
+    work: 'Moved to Statamic in English, French and Spanish, behind Cloudflare. The integrations, the forms and the CRM all made it across.',
+    verdict:
+      'They help people relocate. We relocated their website. The site has been granted permanent residency.',
+    links: [{ label: 'immigria.com', href: 'https://immigria.com' }],
+  },
+  {
+    code: '408',
+    status: 'Request Timeout',
+    title: 'The slow and boring app',
+    client: 'MotaMeet',
+    about: 'Meet people through shared interests',
+    crime: 'Slow. And worse, boring.',
+    work: 'Rebuilt as a maintainable Kotlin Multiplatform app, deployed to Laravel Cloud.',
+    verdict: 'Rehabilitated. Now making friends.',
+    links: [{ label: 'motameet.com', href: 'https://motameet.com' }],
+  },
+  {
+    code: '426',
+    status: 'Upgrade Required',
+    title: 'The People v. Sitting Down',
+    client: 'Desafío de Hábitos',
+    about: 'Corporate wellness game by Ingenia Nutrición',
+    crime: 'A React Native app that needed to get in shape, and an office that did too.',
+    work: 'Ported to Kotlin Multiplatform, with a step counter, Apple Health and Health Connect, plus a custom iOS admin app that configures everything.',
+    verdict: 'Sentenced to 10,000 steps a day. The app got in shape too.',
+    links: [
+      { label: 'desafiohabitos.com', href: 'https://desafiohabitos.com' },
+      {
+        label: 'App Store',
+        href: 'https://apps.apple.com/us/app/desaf%C3%ADo-de-h%C3%A1bitos/id1344333965',
+      },
+      {
+        label: 'Google Play',
+        href: 'https://play.google.com/store/apps/details?id=mx.icode.dpcoach',
+      },
+    ],
+  },
+  {
+    code: '413',
+    status: 'Payload Too Large',
+    title: 'The People v. Elementor',
+    client: 'King & Lords',
+    about: 'Luxury pocket squares, Montréal',
+    crime:
+      'A tiny square of fabric, buried under a page builder. Nobody opens a store because they love dragging blocks.',
+    work: 'Elementor out. Rebuilt in French, English and Spanish on WordPress with Roots Sage, Composer and WooCommerce.',
+    verdict: 'Super fast, easy to use, beautiful. WordPress was innocent all along.',
+    footnote:
+      'Yes, counsel wears a pocket square. No, counsel was not paid in pocket squares.',
+    links: [{ label: 'kingandlords.ca', href: 'https://kingandlords.ca' }],
+  },
+]
+
+export const EVIDENCE = [
+  {
+    title: 'Vibe Trivia',
+    text: 'Live trivia on any topic, played on phones. Any MCP-capable AI can write the questions.',
+    joke: 'The defendant built this voluntarily.',
+    link: { label: 'vibe-trivia.com', href: 'https://vibe-trivia.com' },
+  },
+  {
+    title: 'Meta Ads connector for Looker Studio',
+    text: 'Built for Straltera, open source. Pulls ad spend and purchase value from Meta into Looker Studio reports.',
+    joke: 'We followed the money.',
+    link: {
+      label: 'See the code on GitHub',
+      href: 'https://github.com/arzola/meta-ads-looker-studio-connector',
+    },
+  },
+]
+
+export const PRACTICE_AREAS = [
+  {
+    title: 'Vibe-code rescue',
+    joke: "Your AI wrote it. I'll make it talk.",
+    text: 'Audits, refactors, tests and an honest report on what is salvageable.',
+  },
+  {
+    title: 'AI agents, MCP & harnesses',
+    joke: 'Your agent has the right to remain silent. Mine has evals.',
+    text: 'MCP servers, agent workflows and the guardrails that keep them in line.',
+  },
+  {
+    title: 'Kotlin Multiplatform',
+    joke: 'One codebase, two app stores, zero alibis.',
+    text: 'Also admitted to practice in Flutter and React Native.',
+  },
+  {
+    title: 'WordPress & H5P',
+    joke: 'Cold cases reopened.',
+    text: 'WordPress core contributor and H5P community maintainer. Old projects still get a defense.',
+  },
+  {
+    title: 'Laravel & PHP',
+    joke: 'Two-thousand-line controllers, tried and sentenced.',
+    text: 'Architecture, refactors, bug hunts and tests.',
+  },
+]
+
+export const RELOCATION_STEPS = [
+  {
+    name: 'Case review',
+    title: 'You tell me everything.',
+    text: 'What you have, what hurts, and whether it should move at all.',
+  },
+  {
+    name: 'New identity',
+    title: 'Your site gets a new life story.',
+    text: 'Static for simple sites. Statamic if you want an admin panel.',
+  },
+  {
+    name: 'Safe passage',
+    title: 'Nobody gets left behind.',
+    text: 'Content, URLs, redirects and SEO all come along.',
+  },
+  {
+    name: 'New life',
+    title: 'You sleep at night.',
+    text: 'Fast, on Cloudflare where it fits, with no plugin updates at 2 a.m.',
+  },
+]

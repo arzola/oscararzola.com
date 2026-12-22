@@ -28,10 +28,6 @@ body {
   color: #111827;
 }
 
-a {
-  color: inherit;
-}
-
 .font-display {
   font-family: var(--font-display);
 }
@@ -74,6 +70,7 @@ a {
 /* VHS Chromatic Aberration + Glitch on Title */
 .vhs-title {
   position: relative;
+  white-space: pre-line;
 }
 
 .vhs-title:hover,
@@ -228,34 +225,6 @@ a {
   }
 }
 
-/* Starburst */
-.starburst {
-  position: absolute;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  font-weight: bold;
-  text-transform: uppercase;
-  z-index: 10;
-  transform: rotate(-15deg);
-}
-
-.starburst svg {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-}
-
-.starburst-text {
-  position: relative;
-  z-index: 1;
-  padding: 10px;
-  font-size: 11px;
-  line-height: 1.2;
-  color: white;
-}
-
 /* Staple Marks */
 .staple {
   position: absolute;
@@ -277,35 +246,6 @@ a {
   top: 8px;
   right: 8px;
   transform: rotate(10deg);
-}
-
-/* Sticky Note */
-.sticky-note {
-  position: absolute;
-  top: -20px;
-  right: 20px;
-  background: #fff94f;
-  padding: 16px;
-  width: 180px;
-  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
-  transform: rotate(3deg);
-  z-index: 20;
-}
-
-.sticky-note::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  right: 0;
-  border-width: 0 25px 25px 0;
-  border-style: solid;
-  border-color: #e6e600 #e6e600 transparent transparent;
-}
-
-/* Highlighter Effect */
-.highlight {
-  background: linear-gradient(180deg, transparent 50%, rgba(255, 209, 0, 0.5) 50%);
-  padding: 0 4px;
 }
 
 /* Coffee Stain SVG styles */
@@ -376,13 +316,6 @@ a {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   transform: rotate(-2deg);
-  margin-bottom: 16px;
-}
-
-.seen-on-badge svg {
-  width: 16px;
-  height: 16px;
-  fill: currentColor;
 }
 
 /* Flashing Text */
@@ -439,4 +372,45 @@ a {
   font-weight: bold;
   font-size: 14px;
   font-style: normal;
+}
+
+/* On phones the REC light would sit on top of the text */
+@media (max-width: 639px) {
+  .rec-indicator {
+    display: none;
+  }
+}
+
+/* Stamp on real work */
+.real-stamp {
+  border: 4px double var(--color-os-red);
+  color: var(--color-os-red);
+  background: white;
+  padding: 4px 14px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transform: rotate(-4deg);
+}
+
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
