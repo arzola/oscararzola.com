@@ -103,15 +103,31 @@ Status line: **"Now taking first clients."**
 Honesty box: "I help build WordPress. I'll also tell you when you don't need it,
 and when you do. Big stores and membership sites often should stay."
 
-### 5. Real exhibits
+### 5. Case files (real)
 
-Stamped "ACTUALLY REAL", with links.
+Stamped "ACTUALLY REAL". Each has the crime, the work and the verdict.
 
-- **Exhibit A: Vibe Trivia** (vibe-trivia.com). Live trivia on any topic, played
-  on phones. Any MCP-capable AI can write the questions. "The defendant built
-  this voluntarily."
-- **Exhibit B: MotaMeet** (motameet.com). Meet people through shared interests,
-  on iOS and Android. "Motive: helping people make friends."
+- **Case #301, Moved Permanently: "From Joomla to heaven."** An immigration
+  consultancy's website. *The crime:* Joomla, with a crowd of third-party
+  integrations, intake forms and a CRM all needing to talk to each other.
+  *The work:* moved the site off Joomla and brought the integrations, forms and
+  CRM along. *Verdict:* "Permanent residency granted." The client is not named.
+- **Case #408, Request Timeout: "The slow and boring app."** MotaMeet
+  (motameet.com), which helps people meet through shared interests. *The crime:*
+  slow, and worse, boring. *The work:* rebuilt as a maintainable Kotlin
+  Multiplatform app, deployed to Laravel Cloud. *Verdict:* "Rehabilitated. Now
+  making friends."
+- **Case #413, Payload Too Large: "The People v. Elementor."** King and Lords,
+  an online store. *The crime:* page-builder clutter. "Nobody opens a store
+  because they love dragging blocks." *The work:* removed Elementor and rebuilt
+  on WordPress with Roots Sage, Composer and WooCommerce. *Verdict:* "Super
+  fast, easy to use, beautiful. WordPress was innocent all along."
+
+The third case backs up the honesty box: this one stayed on WordPress.
+
+**Also in evidence: Vibe Trivia** (vibe-trivia.com). Live trivia on any topic,
+played on phones. Any MCP-capable AI can write the questions. "The defendant
+built this voluntarily."
 
 ### 6. Other practice areas
 
@@ -123,12 +139,11 @@ Stamped "ACTUALLY REAL", with links.
 - **WordPress and H5P:** "Cold cases reopened. Old projects still get a defense."
 - **Laravel and PHP:** "Two-thousand-line controllers, tried and sentenced."
 
-### 7. Dramatized cases and testimonials
+### 7. Dramatized testimonials
 
-Keep the three funniest cases and two testimonials, under
-"Dramatized for television". Remove the "70% off bug reports" figure and
-believable attributions such as "CTO, Agency"; use obvious ones such as
-"Satisfied Client, Probably".
+The invented case files are gone. Keep two testimonials, under "Dramatized for
+television", with obviously fake names such as "Satisfied Client, Probably"
+instead of believable ones such as "CTO, Agency".
 
 ### 8. Contact
 
@@ -168,4 +183,6 @@ Pushing to `main` may publish the site, so nothing is pushed without Os's say-so
 - The demo's business is a taco shop.
 - The poster stays, even though it says "Vibe Code Fixer".
 - The crime quiz and "have your agent call my agent" wait for later.
-- MotaMeet's technology is not mentioned, because it has not been confirmed.
+- The immigration consultancy stays anonymous.
+- King and Lords is named, with no link until Os provides its address.
+- No speed or sales figures, because none have been provided.
