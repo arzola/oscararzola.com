@@ -107,11 +107,14 @@ and when you do. Big stores and membership sites often should stay."
 
 Stamped "ACTUALLY REAL". Each has the crime, the work and the verdict.
 
-- **Case #301, Moved Permanently: "From Joomla to heaven."** An immigration
-  consultancy's website. *The crime:* Joomla, with a crowd of third-party
+- **Case #301, Moved Permanently: "From Joomla to heaven."** The lead case,
+  shown larger than the others. Immigria (immigria.com), an immigration
+  consultancy in Montréal. *The crime:* Joomla, with a crowd of third-party
   integrations, intake forms and a CRM all needing to talk to each other.
-  *The work:* moved the site off Joomla and brought the integrations, forms and
-  CRM along. *Verdict:* "Permanent residency granted." The client is not named.
+  *The work:* moved to Statamic in English, French and Spanish, behind
+  Cloudflare, with the integrations, forms and CRM brought along. *Verdict:*
+  "They help people relocate. We relocated their website. The site has been
+  granted permanent residency."
 - **Case #408, Request Timeout: "The slow and boring app."** MotaMeet
   (motameet.com), which helps people meet through shared interests. *The crime:*
   slow, and worse, boring. *The work:* rebuilt as a maintainable Kotlin
@@ -126,7 +129,9 @@ Stamped "ACTUALLY REAL". Each has the crime, the work and the verdict.
   innocent all along." *Footnote:* "Yes, counsel wears a pocket square. No,
   counsel was not paid in pocket squares."
 
-The third case backs up the honesty box: this one stayed on WordPress.
+The first case proves the migration offer. It came from Joomla, so the page never
+calls it a WordPress migration. The third backs up the honesty box: it stayed on
+WordPress.
 
 **Also in evidence: Vibe Trivia** (vibe-trivia.com). Live trivia on any topic,
 played on phones. Any MCP-capable AI can write the questions. "The defendant
@@ -186,6 +191,7 @@ Pushing to `main` may publish the site, so nothing is pushed without Os's say-so
 - The demo's business is a taco shop.
 - The poster stays, even though it says "Vibe Code Fixer".
 - The crime quiz and "have your agent call my agent" wait for later.
-- The immigration consultancy stays anonymous.
+- Immigria is named and linked. The residency joke is about the website only,
+  never about its clients or their immigration results.
 - King & Lords is named and linked. The footnote is a joke for Os to confirm.
 - No speed or sales figures, because none have been provided.
