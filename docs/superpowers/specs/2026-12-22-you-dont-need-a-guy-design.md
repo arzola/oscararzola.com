@@ -117,11 +117,14 @@ Stamped "ACTUALLY REAL". Each has the crime, the work and the verdict.
   slow, and worse, boring. *The work:* rebuilt as a maintainable Kotlin
   Multiplatform app, deployed to Laravel Cloud. *Verdict:* "Rehabilitated. Now
   making friends."
-- **Case #413, Payload Too Large: "The People v. Elementor."** King and Lords,
-  an online store. *The crime:* page-builder clutter. "Nobody opens a store
-  because they love dragging blocks." *The work:* removed Elementor and rebuilt
-  on WordPress with Roots Sage, Composer and WooCommerce. *Verdict:* "Super
-  fast, easy to use, beautiful. WordPress was innocent all along."
+- **Case #413, Payload Too Large: "The People v. Elementor."** King & Lords
+  (kingandlords.ca), luxury pocket squares from Montréal. *The crime:* a tiny
+  square of fabric, buried under a page builder. "Nobody opens a store because
+  they love dragging blocks." *The work:* removed Elementor and rebuilt in
+  French, English and Spanish on WordPress with Roots Sage, Composer and
+  WooCommerce. *Verdict:* "Super fast, easy to use, beautiful. WordPress was
+  innocent all along." *Footnote:* "Yes, counsel wears a pocket square. No,
+  counsel was not paid in pocket squares."
 
 The third case backs up the honesty box: this one stayed on WordPress.
 
@@ -184,5 +187,5 @@ Pushing to `main` may publish the site, so nothing is pushed without Os's say-so
 - The poster stays, even though it says "Vibe Code Fixer".
 - The crime quiz and "have your agent call my agent" wait for later.
 - The immigration consultancy stays anonymous.
-- King and Lords is named, with no link until Os provides its address.
+- King & Lords is named and linked. The footnote is a joke for Os to confirm.
 - No speed or sales figures, because none have been provided.
