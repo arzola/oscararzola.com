@@ -6,7 +6,7 @@ export const SERVICES = [
     title: 'Apps & SaaS',
     replaces: 'Replaces: the app guy, and the other app guy for Android.',
     text: 'Mobile apps, web platforms and the backends behind them, from first version to rescue mission.',
-    proof: 'MotaMeet, Desafío de Hábitos, Vibe Trivia',
+    proof: 'SimplyFile, MotaMeet, Desafío de Hábitos, Vibe Trivia',
   },
   {
     title: 'Workflows & integrations',
@@ -18,7 +18,7 @@ export const SERVICES = [
     title: 'CRMs & internal tools',
     replaces: 'Replaces: the spreadsheet only one guy understands.',
     text: 'Intake, admin panels and back offices shaped around how you actually work.',
-    proof: 'Immigria, the Desafío de Hábitos admin app',
+    proof: 'SimplyFile, the Desafío de Hábitos admin app',
   },
   {
     title: 'Website migrations',
@@ -30,6 +30,7 @@ export const SERVICES = [
 
 export const CASES = [
   {
+    wide: true,
     code: '301',
     status: 'Moved Permanently',
     title: 'From Joomla to heaven',
@@ -37,7 +38,7 @@ export const CASES = [
     about: 'Immigration consultancy, Montréal',
     crime:
       'Joomla, with a crowd of third-party integrations, intake forms and a CRM that all needed to talk to each other.',
-    work: 'Moved to Statamic in English, French and Spanish, behind Cloudflare. The integrations, the forms and the CRM all made it across.',
+    work: 'Moved to Statamic in English, French and Spanish, behind Cloudflare. The integrations and forms made it across, connected to the CRM they already use.',
     verdict:
       'They help people relocate. We relocated their website. The site has been granted permanent residency.',
     links: [{ label: 'immigria.com', href: 'https://immigria.com' }],
@@ -87,6 +88,19 @@ export const CASES = [
     footnote:
       'Yes, counsel wears a pocket square. No, counsel was not paid in pocket squares.',
     links: [{ label: 'kingandlords.ca', href: 'https://kingandlords.ca' }],
+  },
+  {
+    wide: true,
+    code: '102',
+    status: 'Processing',
+    title: 'Fake lawyer builds software for real lawyers',
+    client: 'SimplyFile',
+    about: 'Case management platform for immigration law firms',
+    crime:
+      'Every case scattered across a shared drive, an inbox, a spreadsheet, a chat and one very important sticky note.',
+    work: 'Building one place for cases, deadlines, documents, messages and each client’s whole history.',
+    verdict: 'Still in session. The sticky note has agreed to testify.',
+    links: [{ label: 'mysimplyfile.com', href: 'https://mysimplyfile.com' }],
   },
 ]
 

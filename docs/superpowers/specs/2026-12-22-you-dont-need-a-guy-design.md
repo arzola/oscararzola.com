@@ -13,6 +13,11 @@ now one of four services instead of the headline.
 - Case files move up, before the demo. The demo, who does what and the
   relocation program now explain the website service.
 - "Now taking first clients" applies only to AI-managed websites.
+- Immigria: Os connected the site to the CRM they already use. Os did not build
+  the CRM, and the page must not suggest it.
+- New Case #102, Processing: SimplyFile (mysimplyfile.com), a case management
+  platform for immigration law firms that Os is building. Full width, last, and
+  shown as in progress. It is the exhibit for CRMs.
 
 ## Intent
 
