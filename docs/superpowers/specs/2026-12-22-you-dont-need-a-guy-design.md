@@ -120,6 +120,14 @@ Stamped "ACTUALLY REAL". Each has the crime, the work and the verdict.
   slow, and worse, boring. *The work:* rebuilt as a maintainable Kotlin
   Multiplatform app, deployed to Laravel Cloud. *Verdict:* "Rehabilitated. Now
   making friends."
+- **Case #426, Upgrade Required: "The People v. Sitting Down."** Desafío de
+  Hábitos (desafiohabitos.com), a corporate wellness app by Ingenia Nutrición
+  where coworkers compete on healthy habits. *The crime:* a React Native app
+  that needed to get in shape, and an office that did too. *The work:* ported to
+  Kotlin Multiplatform, with a step counter, Apple Health and Health Connect,
+  and a custom iOS admin app that configures everything. *Verdict:* "Sentenced
+  to 10,000 steps a day. The app got in shape too." Links to the site, the App
+  Store and Google Play.
 - **Case #413, Payload Too Large: "The People v. Elementor."** King & Lords
   (kingandlords.ca), luxury pocket squares from Montréal. *The crime:* a tiny
   square of fabric, buried under a page builder. "Nobody opens a store because
@@ -130,8 +138,11 @@ Stamped "ACTUALLY REAL". Each has the crime, the work and the verdict.
   counsel was not paid in pocket squares."
 
 The first case proves the migration offer. It came from Joomla, so the page never
-calls it a WordPress migration. The third backs up the honesty box: it stayed on
-WordPress.
+calls it a WordPress migration. King & Lords
+backs up the honesty box: it stayed on WordPress. MotaMeet and Desafío de Hábitos
+prove the Kotlin Multiplatform work.
+
+Layout: Immigria full width, the other three in a row below (stacked on phones).
 
 **Also in evidence: Vibe Trivia** (vibe-trivia.com). Live trivia on any topic,
 played on phones. Any MCP-capable AI can write the questions. "The defendant
@@ -193,5 +204,6 @@ Pushing to `main` may publish the site, so nothing is pushed without Os's say-so
 - The crime quiz and "have your agent call my agent" wait for later.
 - Immigria is named and linked. The residency joke is about the website only,
   never about its clients or their immigration results.
+- Desafío de Hábitos is named and linked, credited to Ingenia Nutrición.
 - King & Lords is named and linked. The footnote is a joke for Os to confirm.
 - No speed or sales figures, because none have been provided.
