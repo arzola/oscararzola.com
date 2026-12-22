@@ -95,10 +95,10 @@ export const CASES = [
     status: 'Processing',
     title: 'Fake lawyer builds software for real lawyers',
     client: 'SimplyFile',
-    about: 'Case management platform for immigration law firms',
+    about: 'My own case management platform for immigration law firms, built with Immigria',
     crime:
       'Every case scattered across a shared drive, an inbox, a spreadsheet, a chat and one very important sticky note.',
-    work: 'Building one place for cases, deadlines, documents, messages and each client’s whole history.',
+    work: 'Building one place for cases, deadlines, documents, messages and each client’s whole history. Immigria came for a website and stayed to build a product.',
     verdict: 'Still in session. The sticky note has agreed to testify.',
     links: [{ label: 'mysimplyfile.com', href: 'https://mysimplyfile.com' }],
   },

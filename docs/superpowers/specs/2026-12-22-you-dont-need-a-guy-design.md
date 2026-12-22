@@ -16,7 +16,7 @@ now one of four services instead of the headline.
 - Immigria: Os connected the site to the CRM they already use. Os did not build
   the CRM, and the page must not suggest it.
 - New Case #102, Processing: SimplyFile (mysimplyfile.com), a case management
-  platform for immigration law firms that Os is building. Full width, last, and
+  platform for immigration law firms that Os owns and is building with Immigria. Full width, last, and
   shown as in progress. It is the exhibit for CRMs.
 
 ## Intent
